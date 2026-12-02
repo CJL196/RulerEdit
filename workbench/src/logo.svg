@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>RulerEdit</title>
+  <rect x="4" y="4" width="120" height="120" rx="22" fill="#fff" stroke="#c5d9d3" stroke-width="1.4"/>
+  <g fill="#7657b5">
+    <circle cx="24.5" cy="103" r="2.4"/>
+    <circle cx="18" cy="105.5" r="1.7"/>
+    <circle cx="12.8" cy="106" r="1"/>
+  </g>
+  <g transform="translate(64 64) rotate(-46)" stroke="#182624" stroke-linejoin="round">
+    <path d="M-48 0l17-8h76q4 0 4 4v8q0 4-4 4h-76z" fill="#f4c84c" stroke-width="3.5"/>
+    <path d="M-31-8l-17 8 17 8 3-8z" fill="#e8b986" stroke-width="2.6"/>
+    <path d="M-48 0l7-3.3v6.6z" fill="#182624" stroke="none"/>
+    <path d="M-25-3h59" stroke="#fff1b2" stroke-width="2.3" stroke-linecap="round"/>
+    <path d="M39-6.4v12.8" stroke="#7657b5" stroke-width="5"/>
+  </g>
+  <g transform="translate(64 64) rotate(34)">
+    <rect x="-47" y="-15" width="94" height="30" rx="5" fill="#09665c" stroke="#182624" stroke-width="4"/>
+    <path d="M-30 -15v12 M-18 -15v7 M-6 -15v12 M6 -15v7 M18 -15v12 M30 -15v7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-34 9h68" fill="none" stroke="#6aa99e" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+node_modules/
+workbench/website/
+runtime/
+training/cache/
+training/dataset/
+training/models/
+training/runs/
+*.safetensors
+workbench/sandbox-runtime/
