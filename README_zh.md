@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-Jinglin Chen, Shiyi Zhang, Zetong Zhao, Shilin Ma, Yansong Tang $^†$ <br>
+<a href="https://github.com/CJL196">Jinglin Chen</a>, <a href="https://github.com/shiyi-zh0408">Shiyi Zhang</a>, Zetong Zhao, <a href="https://msssl.github.io/">Shilin Ma</a>, <a href="https://andytang15.github.io/">Yansong Tang</a> $^†$ <br>
 Tsinghua Shenzhen International Graduate School, Tsinghua University
 </p>
 
