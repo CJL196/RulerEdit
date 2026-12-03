@@ -7,10 +7,10 @@
 <a href="https://github.com/CJL196/RulerEdit"><img src="https://img.shields.io/badge/GitHub-Code-181717.svg" alt="GitHub"></a>
 </p>
 
-<p align="center">
-<a href="https://github.com/CJL196">Jinglin Chen</a>, <a href="https://github.com/shiyi-zh0408">Shiyi Zhang</a>, Zetong Zhao, <a href="https://msssl.github.io/">Shilin Ma</a>, <a href="https://andytang15.github.io/">Yansong Tang</a> $^†$ <br>
-Tsinghua Shenzhen International Graduate School, Tsinghua University
-</p>
+<h3 align="center">
+<a href="https://github.com/CJL196">Jinglin Chen</a>, <a href="https://github.com/shiyi-zh0408">Shiyi Zhang</a>, Zetong Zhao, <a href="https://msssl.github.io/">Shilin Ma</a>, <a href="https://andytang15.github.io/">Yansong Tang</a> $^†$
+</h3>
+<h4 align="center">Tsinghua University</h4>
 
 <p align="center"><a href="README.md">English</a> | <a href="README_zh.md">简体中文</a></p>
 
