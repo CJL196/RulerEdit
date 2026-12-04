@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/ruleredit-banner.svg" alt="RulerEdit: Quantitative Image Editing via 3D Rulers" width="820"></p>
 
 <p align="center">
-<a href="https://arxiv.org/abs/ARXIV_ID"><img src="https://img.shields.io/badge/arXiv-Paper-b31b1b.svg" alt="arXiv"></a>
+<a href="https://arxiv.org/abs/2612.06292"><img src="https://img.shields.io/badge/arXiv-Paper-b31b1b.svg" alt="arXiv"></a>
 <a href="https://cjl196.github.io/RulerEdit-page/"><img src="https://img.shields.io/badge/Project-Page-2878B5.svg" alt="Project Page"></a>
 <a href="https://huggingface.co/cjl196/RulerEdit"><img src="https://img.shields.io/badge/Hugging%20Face-Model-FFD21E.svg" alt="Hugging Face"></a>
 <a href="https://github.com/CJL196/RulerEdit"><img src="https://img.shields.io/badge/GitHub-Code-181717.svg" alt="GitHub"></a>
