@@ -117,9 +117,13 @@ python workbench/server.py
 ## 引用
 
 ```bibtex
-@misc{chen2027ruleredit,
-  title  = {RulerEdit: Quantitative Image Editing via 3D Rulers},
-  author = {Chen, Jinglin and Zhang, Shiyi and Zhao, Zetong and Ma, Shilin and Tang, Yansong},
-  year   = {2027}
+@misc{chen2026ruleredit,
+  title         = {{RulerEdit}: Quantitative Image Editing via {3D} Rulers},
+  author        = {Chen, Jinglin and Zhang, Shiyi and Zhao, Zetong and Ma, Shilin and Tang, Yansong},
+  year          = {2026},
+  eprint        = {2612.06292},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.06292}
 }
 ```
